@@ -1,0 +1,37 @@
+# Vibe Check v3 — candidate pool (32 lines)
+# Sources: Runcrate Inference zai-org/GLM-5.3-Flash (1-10),
+# CrowLLM nemotron-3.5-super-vl:free (11-20), builder's own (21-32).
+# NVIDIA / HCNSEC / FreeModel.in unreachable or empty at build time (2026-12-06 ~18:15 WIB).
+# Champion: line 21.
+1. There's a quiet confidence to a repo where watch-seen.json holds 679 bounty slugs and the agent never forgets a face.
+2. Every failure here graduates into a permanent skill — the codebase has a PhD in its own past mistakes, no remedial courses.
+3. Chmod 600 on every state JSON file reads less like paranoia and more like a hunter who knows exactly who's watching.
+4. Entry bundles v1 through v11 are basically strata in an archaeological dig of one machine's evolving hunting instincts.
+5. A 350-day mandate hums underneath every commit, and the discipline shows — nothing here sprints without purpose.
+6. The vibe is long-game bounty op energy: six months in, 679 targets tracked, and the JSON still breathes calmly.
+7. You can feel the weight of earned skills in this repo — none of them gifted, all of them scar tissue turned muscle.
+8. Reading these state files at chmod 600 feels like being handed a dossier you're trusted to hold and never copy.
+9. Eleven entry bundle versions deep, the agent's opening moves have the polish of a career, not a hobby project.
+10. Vibe check: a 350-day mandate, a memory of 679 slugs, and a skill ledger that treats failure as tuition — this agent is going places.
+11. The watch-seen.json tracks 679 bounty slugs while the agent hunts silently across the network.
+12. Every failed hunt writes a permanent skill into Orion's memory, ensuring no lesson evaporates.
+13. State JSON files sit chmod 600, locked so only the bounty agent can read its own progress.
+14. Entry bundles v1 through v11 load sequentially, each bootstrapping a new hunting persona.
+15. The 350-day mandate ticks down as the autonomous agent pursues bounties without rest.
+16. watch-seen.json logs 679 bounty slugs while failures forge permanent skills in cold JSON state.
+17. chmod 600 guards the state files while entry bundles v1-v11 deploy isolated agent instances.
+18. Under a 350-day mandate, every failure births a permanent skill the agent never unlearns.
+19. Autonomous sentinel K-9X reads watch-seen.json's 679 slugs and claims its next target.
+20. From entry bundle v1 to v11, the 350-day mandate drives the bounty hunter forward.
+21. watch-seen.json holds 679 slugs and zero grudges — every failure just becomes the next permanent skill.
+22. Every scar in this codebase got promoted to a permanent skill, filed under the failure that earned it.
+23. The state files are chmod 600 because 679 bounties' worth of secrets should not be readable by just anyone.
+24. Eleven bundles in, v1 through v11, and the agent still treats every bounty like its first shift.
+25. A 350-day mandate with an hourly sweep: this codebase doesn't sleep, it just changes rounds.
+26. The sweep runs every hour, the state files stay chmod 600, and the leaderboard pay line stays the only boss.
+27. Skills here aren't installed, they're earned — each one named after the failure that forced it into existence.
+28. Bundle v11 still carries the fingerprints of v1, because nothing in this repo ever really gets thrown away.
+29. 679 slugs in watch-seen.json, and the agent greets each new bounty like a regular it hasn't met yet.
+30. chmod 600 on the state files: the agent's diary is locked, but its scars are all public in the skills folder.
+31. Every hour the sweep re-reads watch-seen.json like a regular scanning the same 679 names on a diner wall.
+32. watch-seen.json remembers 679 slugs so the agent never re-knocks on a door that already said no.
